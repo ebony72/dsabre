@@ -18,9 +18,11 @@ Checked, per routed circuit:
                 adjacent to its own endpoint, in its own core; the two
                 endpoints are one physical link and their cores are
                 NEIGHBOURS in the core graph (the one-hop restriction).
-  GATE  q1 q2   either the two operands are adjacent in the chip graph (a
-                genuine local gate) or the immediately preceding entry is a
-                TGATE for this very pair (a remote gate).
+  GATE  q1 q2 c either the two operands are adjacent inside core c, an edge
+                of intra[c] (a genuine local gate), or the immediately
+                preceding entry is a TGATE for this very pair (a remote gate).
+                Adjacency in the chip graph is not enough: it includes the
+                inter-core links, and a gate across one is remote.
 
   Gate stream   the multiset of executed 2Q gates equals the circuit's, and
                 for every qubit the order of its gates matches the circuit's
@@ -151,13 +153,17 @@ def replay(trace, arch, initial_layout, qc_pairs):
         elif kind == "GATE":
             _, q1, q2, c = ev
             p1, p2 = l2p[q1], l2p[q2]
-            local  = arch.Gr.has_edge(p1, p2)
+            # `arch.Gr` also holds the inter-core links, so its adjacency would
+            # pass a gate on the two ends of a link as local -- exactly the
+            # remote gate a TGATE exists to execute.
+            local  = (arch.core_of(p1) == arch.core_of(p2) == c
+                      and arch.intra[c].has_edge(p1, p2))
             remote = (prev is not None and prev[0] == "TGATE"
                       and {prev[1], prev[2]} == {q1, q2})
             if not (local or remote):
                 raise ReplayError(
-                    f"[{k}] GATE {q1},{q2} on {p1},{p2}: not adjacent and not "
-                    f"preceded by a matching TGATE")
+                    f"[{k}] GATE {q1},{q2} on {p1},{p2}: not adjacent inside "
+                    f"core {c} and not preceded by a matching TGATE")
             executed.append(frozenset((q1, q2)))
 
         else:
