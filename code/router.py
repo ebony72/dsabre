@@ -1387,8 +1387,14 @@ class General_dSABRE_Router:
                         metrics["1q_gates"] += 1
                         wdag.remove_op_node(n)
                         progress = True
+                # The main loop's test, same-core included: `arch.Gr` also holds
+                # the inter-core links, so adjacency alone retires a gate on the
+                # two ends of a link as a local CX -- no teleport, no EPR pair.
                 ready = [n for n in self._front_2q(wdag)
-                         if arch.Gr.has_edge(l2p[n.qargs[0]], l2p[n.qargs[1]])]
+                         if (arch.core_of(l2p[n.qargs[0]])
+                             == arch.core_of(l2p[n.qargs[1]])
+                             and arch.Gr.has_edge(l2p[n.qargs[0]],
+                                                  l2p[n.qargs[1]]))]
                 for n in ready:
                     wdag.remove_op_node(n)
                     if self.config.trace_routing:
