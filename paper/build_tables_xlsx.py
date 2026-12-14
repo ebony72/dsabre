@@ -1,4 +1,6 @@
 """Collect all tables from dsabre.tex and appendices.tex into a single .xlsx."""
+from pathlib import Path
+
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill
 from openpyxl.utils import get_column_letter
@@ -318,6 +320,6 @@ add_sheet("T_dmaps_fill", "Table: Fill-ratio sweep — QFT on fixed 4-chip B-gri
 # Reorder: Index first
 wb._sheets = [wb["Index"]] + [s for s in wb._sheets if s.title != "Index"]
 
-out = "/Users/sanjiangli/Documents/pyzoo/dsabre/paper/paper_tables.xlsx"
+out = Path(__file__).resolve().parent / "paper_tables.xlsx"
 wb.save(out)
 print(f"Wrote {out} with {len(wb.sheetnames)} sheets")
