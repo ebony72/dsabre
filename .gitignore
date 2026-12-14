@@ -37,3 +37,7 @@ paper/*.bib
 paper/fig/
 paper/*.md
 paper/submission/
+v2/paper/*.tex
+v2/paper/*.bib
+v2/paper/fig/
+v2/paper/*.md

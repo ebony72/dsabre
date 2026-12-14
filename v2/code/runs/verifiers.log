@@ -1,0 +1,101 @@
+router trace verifies: 2q=20 swaps=48 teles=15
+link-crossing GATE records rejected: 7, e.g. [0] GATE q0,q1 on 7 (core 0) and 20 (core 1): the two ends of an inter-core link, a remote gate executed as a local one
+PASS
+test_verify rc=0
+drained to empty: eprs=70 1q=216 safe_routes=53 failed=0 force_make_room=0 exit_free=[4, 16, 16, 16, 16, 16]
+link-straddling front layer: eprs=24 ls=83 safe_routes=26 failure_log=[('ITERATION_LIMIT_SAFE_DRAIN', 0, 82, 3.2079406082630157e-06)]
+drain after 60 ordinary iterations: eprs=833 ls=3779 safe_routes=559
+PASS
+test_safe_drain rc=0
+B-grid 2x2 4x4   (25q/36q)   P=  64  pairs=   4096  mismatches=0      setup  0.004s ->  0.001s ( 4.1x)  tables      281KB ->      60KB ( 4.7x)  cached=2080
+H-grid 2x3 4x4   (64q)       P=  96  pairs=   9216  mismatches=0      setup  0.007s ->  0.001s ( 4.9x)  tables      590KB ->      97KB ( 6.1x)  cached=4656
+H-grid 2x3 5x5   (100q)      P= 150  pairs=  22500  mismatches=0      setup  0.017s ->  0.003s ( 6.1x)  tables     1438KB ->     218KB ( 6.6x)  cached=11325
+H-grid 4x3 5x5   (200q)      P= 300  pairs=  90000  mismatches=0      setup  0.062s ->  0.006s (10.1x)  tables     5340KB ->     481KB (11.1x)  cached=45150
+H-grid 2x3 9x9   (360q)      P= 486  pairs= 236196  mismatches=0      setup  0.184s ->  0.028s ( 6.6x)  tables    15072KB ->    2166KB ( 7.0x)  cached=118341
+heavy-hex ring x4            P= 108  pairs=  11664  mismatches=0      setup  0.008s ->  0.002s ( 3.7x)  tables      798KB ->     164KB ( 4.9x)  cached=5886
+heavy-hex star x4            P= 108  pairs=  11664  mismatches=0      setup  0.008s ->  0.003s ( 3.1x)  tables      798KB ->     162KB ( 4.9x)  cached=5886
+
+PASS: hierarchical d_phys is exact on every pair of every architecture.
+verify_architecture rc=0
+== verify_shared_ext --quick, v2 tree
+
+========================================================================
+  25q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+ae                   22/253         23/288         23/288  MISMATCH
+ghz                     1/4            1/4            1/4  ok
+graphstate             2/15           2/15           2/15  ok
+qft                  33/332         33/332         33/332  ok
+qnn                  46/649         47/661         47/661  MISMATCH
+random             181/1208       181/1208       181/1208  ok
+
+========================================================================
+  36q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+bv                     1/13           1/13           1/13  ok
+dj                     3/23           3/23           3/23  ok
+qaoa                134/994       134/1017       134/1017  MISMATCH
+qpeexact             62/574         62/612         62/612  MISMATCH
+vqe_su2                9/45           9/45           9/45  ok
+wstate                 6/40           6/40           6/40  ok
+
+========================================================================
+  64q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+ae                 200/1547       165/1325       165/1325  MISMATCH
+ghz                    6/39           6/39           6/39  ok
+graphstate            15/88          15/88          15/88  ok
+multiplier        1285/8969      1285/8969      1285/8969  ok
+qaoa               538/3759       555/3734       555/3734  MISMATCH
+qft                176/1397       180/1480       180/1480  MISMATCH
+qnn                495/5344       539/5260       539/5260  MISMATCH
+qpeexact           184/1565       187/1576       187/1576  MISMATCH
+random             718/3621       732/3603       732/3603  MISMATCH
+
+------------------------------------------------------------------------
+FAIL: 10 of 21 circuits differ from the evaluated shared arm.
+verify_shared_ext (v2) rc=1
+== verify_shared_ext --quick, revision tree (../../code)
+
+========================================================================
+  25q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+ae                   22/253         23/288         23/288  MISMATCH
+ghz                     1/4            1/4            1/4  ok
+graphstate             2/15           2/15           2/15  ok
+qft                  33/332         33/332         33/332  ok
+qnn                  46/649         47/661         47/661  MISMATCH
+random             181/1208       181/1208       181/1208  ok
+
+========================================================================
+  36q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+bv                     1/13           1/13           1/13  ok
+dj                     3/23           3/23           3/23  ok
+qaoa                134/994       134/1017       134/1017  MISMATCH
+qpeexact             62/574         62/612         62/612  MISMATCH
+vqe_su2                9/45           9/45           9/45  ok
+wstate                 6/40           6/40           6/40  ok
+
+========================================================================
+  64q
+========================================================================
+circuit            expected        default      SharedExt  verdict
+ae                 200/1547       165/1325       165/1325  MISMATCH
+ghz                    6/39           6/39           6/39  ok
+graphstate            15/88          15/88          15/88  ok
+multiplier        1285/8969      1285/8969      1285/8969  ok
+qaoa               538/3759       555/3734       555/3734  MISMATCH
+qft                176/1397       180/1480       180/1480  MISMATCH
+qnn                495/5344       539/5260       539/5260  MISMATCH
+qpeexact           184/1565       187/1576       187/1576  MISMATCH
+random             718/3621       732/3603       732/3603  MISMATCH
+
+------------------------------------------------------------------------
+FAIL: 10 of 21 circuits differ from the evaluated shared arm.
+verify_shared_ext (revision) rc=1

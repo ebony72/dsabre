@@ -1,0 +1,57 @@
+
+==============================================================================
+  25q   (6 circuits, trace=True, hierarchical_dphys=True)
+==============================================================================
+circuit            cx  passes   t_base   t_fast  speedup     verdict
+ae                558       9     2.02     0.41    4.87x   IDENTICAL
+ghz                24       9     0.01     0.00    2.92x   IDENTICAL
+graphstate         25       9     0.02     0.01    2.83x   IDENTICAL
+qft               580       9     1.45     0.43    3.39x   IDENTICAL
+qnn              1223       9     5.19     1.32    3.93x   IDENTICAL
+random           1124       9    13.49     2.77    4.86x   IDENTICAL
+------------------------------------------------------------------------------
+TOTAL                            22.18     4.95    4.48x  ALL IDENTICAL
+  hierarchical d_phys: 1140 pairs memoised over the whole suite, vs 4096 in the dense table (27.8%)
+
+==============================================================================
+  36q   (6 circuits, trace=False, hierarchical_dphys=True)
+==============================================================================
+circuit            cx  passes   t_base   t_fast  speedup     verdict
+bv                 17       9     0.02     0.01    2.50x   IDENTICAL
+dj                 35       9     0.03     0.01    2.43x   IDENTICAL
+qaoa             1200       9     7.42     1.58    4.69x   IDENTICAL
+qpeexact         1019       9     4.34     1.13    3.82x   IDENTICAL
+vqe_su2           105       9     0.15     0.04    3.51x   IDENTICAL
+wstate             70       9     0.06     0.02    3.21x   IDENTICAL
+------------------------------------------------------------------------------
+TOTAL                            12.02     2.80    4.29x  ALL IDENTICAL
+  hierarchical d_phys: 1376 pairs memoised over the whole suite, vs 4096 in the dense table (33.6%)
+
+==============================================================================
+  64q   (9 circuits, trace=False, hierarchical_dphys=True)
+==============================================================================
+circuit            cx  passes   t_base   t_fast  speedup     verdict
+ae               1962       9    26.20     4.92    5.32x   IDENTICAL
+ghz                63       9     0.06     0.02    3.10x   IDENTICAL
+graphstate         64       9     0.18     0.05    3.34x   IDENTICAL
+multiplier      13040       9  1415.03   233.29    6.07x   IDENTICAL
+qaoa             3920       9    81.58    13.76    5.93x   IDENTICAL
+qft              1966       9    28.19     5.34    5.28x   IDENTICAL
+qnn              8126       9   255.49    49.90    5.12x   IDENTICAL
+qpeexact         2139       9    27.13     5.70    4.76x   IDENTICAL
+random           1627       9    43.87     7.04    6.23x   IDENTICAL
+------------------------------------------------------------------------------
+TOTAL                          1877.73   320.01    5.87x  ALL IDENTICAL
+  hierarchical d_phys: 3798 pairs memoised over the whole suite, vs 9216 in the dense table (41.2%)
+
+==============================================================================
+  360q   (2 circuits, trace=False, hierarchical_dphys=True)
+==============================================================================
+circuit            cx  passes   t_base   t_fast  speedup     verdict
+qft             13300       3   542.26   107.31    5.05x   IDENTICAL
+qpeexact        13979       3   483.46   131.26    3.68x   IDENTICAL
+------------------------------------------------------------------------------
+TOTAL                          1025.72   238.57    4.30x  ALL IDENTICAL
+  hierarchical d_phys: 14408 pairs memoised over the whole suite, vs 236196 in the dense table (6.1%)
+
+PASS: the default router is output-identical to the frozen baseline on every pass of every seed of every circuit checked.

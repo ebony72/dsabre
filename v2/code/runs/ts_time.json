@@ -1,0 +1,229 @@
+{
+ "meta": {
+  "date": "2026-12-14",
+  "binary": "/Users/sanjiangli/Documents/telesabre/telesabre",
+  "note": "isolated, sequential; see docstring"
+ },
+ "results": {
+  "64q/ghz": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 0.04,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 16,
+     "ls": 132
+    }
+   ],
+   "total_s": 0.04,
+   "seed0_s": 0.04,
+   "eprs": 16,
+   "published": 16,
+   "matches_published": true
+  },
+  "64q/graphstate": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 1.91,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 62,
+     "ls": 281
+    }
+   ],
+   "total_s": 1.91,
+   "seed0_s": 1.91,
+   "eprs": 62,
+   "published": 62,
+   "matches_published": true
+  },
+  "64q/qpeexact": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 1.11,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 289,
+     "ls": 1706
+    }
+   ],
+   "total_s": 1.11,
+   "seed0_s": 1.11,
+   "eprs": 289,
+   "published": 289,
+   "matches_published": true
+  },
+  "64q/ae": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 1.28,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 353,
+     "ls": 1494
+    }
+   ],
+   "total_s": 1.28,
+   "seed0_s": 1.28,
+   "eprs": 353,
+   "published": 353,
+   "matches_published": true
+  },
+  "64q/qft": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 6.4,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 312,
+     "ls": 1711
+    }
+   ],
+   "total_s": 6.4,
+   "seed0_s": 6.4,
+   "eprs": 312,
+   "published": 312,
+   "matches_published": true
+  },
+  "64q/random": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 39.71,
+     "ok": false,
+     "timed_out": false,
+     "eprs": null,
+     "ls": null
+    }
+   ],
+   "total_s": 39.71,
+   "seed0_s": 39.71,
+   "eprs": null,
+   "published": null,
+   "matches_published": true
+  },
+  "64q/qaoa": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 39.22,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 956,
+     "ls": 4189
+    }
+   ],
+   "total_s": 39.22,
+   "seed0_s": 39.22,
+   "eprs": 956,
+   "published": 956,
+   "matches_published": true
+  },
+  "64q/qnn": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 9.13,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 889,
+     "ls": 5471
+    }
+   ],
+   "total_s": 9.13,
+   "seed0_s": 9.13,
+   "eprs": 889,
+   "published": 889,
+   "matches_published": true
+  },
+  "64q/multiplier": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 109.92,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 1601,
+     "ls": 9654
+    }
+   ],
+   "total_s": 109.92,
+   "seed0_s": 109.92,
+   "eprs": 1601,
+   "published": 1601,
+   "matches_published": true
+  },
+  "100q/qft": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 3.86,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 248,
+     "ls": 2414
+    }
+   ],
+   "total_s": 3.86,
+   "seed0_s": 3.86,
+   "eprs": 248,
+   "published": 248,
+   "matches_published": true
+  },
+  "200q/qft": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 65.0,
+     "ok": true,
+     "timed_out": false,
+     "eprs": 1232,
+     "ls": 7089
+    }
+   ],
+   "total_s": 65.0,
+   "seed0_s": 65.0,
+   "eprs": 1232,
+   "published": 1232,
+   "matches_published": true
+  },
+  "360q/qft": {
+   "runs": [
+    {
+     "seed": 0,
+     "t": 359.44,
+     "ok": false,
+     "timed_out": false,
+     "eprs": null,
+     "ls": null
+    },
+    {
+     "seed": 1,
+     "t": 354.04,
+     "ok": false,
+     "timed_out": false,
+     "eprs": null,
+     "ls": null
+    },
+    {
+     "seed": 2,
+     "t": 356.68,
+     "ok": false,
+     "timed_out": false,
+     "eprs": null,
+     "ls": null
+    }
+   ],
+   "total_s": 1070.16,
+   "seed0_s": 359.44,
+   "eprs": null,
+   "published": null,
+   "matches_published": true
+  }
+ }
+}

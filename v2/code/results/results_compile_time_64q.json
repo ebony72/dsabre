@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "date": "2026-07-31",
+  "suite": "64q",
+  "arch": "H-grid 2x3 of 4x4 (96 physical)",
+  "router": "dSE (dsabre_ext.dSABRE_BurstExt)",
+  "hw": "deadlock_limit=100, max_backup_attempts=100, max_iterations=20000",
+  "note": "total_s is the cost of the full best-of-3 protocol; benchmark.py's time_s records best_seed_s only"
+ },
+ "results": [
+  {
+   "circuit": "ghz",
+   "cx": 63,
+   "per_seed_s": [
+    0.02,
+    0.02,
+    0.01
+   ],
+   "total_s": 0.05,
+   "best_seed_s": 0.01,
+   "eprs": [
+    6,
+    6,
+    6
+   ],
+   "best_epr": 6,
+   "reproduces": false
+  },
+  {
+   "circuit": "graphstate",
+   "cx": 64,
+   "per_seed_s": [
+    0.04,
+    0.06,
+    0.04
+   ],
+   "total_s": 0.14,
+   "best_seed_s": 0.04,
+   "eprs": [
+    20,
+    26,
+    15
+   ],
+   "best_epr": 15,
+   "reproduces": false
+  },
+  {
+   "circuit": "qpeexact",
+   "cx": 2139,
+   "per_seed_s": [
+    0.61,
+    0.63,
+    0.79
+   ],
+   "total_s": 2.03,
+   "best_seed_s": 0.61,
+   "eprs": [
+    220,
+    187,
+    197
+   ],
+   "best_epr": 187,
+   "reproduces": false
+  },
+  {
+   "circuit": "ae",
+   "cx": 1962,
+   "per_seed_s": [
+    0.87,
+    0.81,
+    0.85
+   ],
+   "total_s": 2.53,
+   "best_seed_s": 0.81,
+   "eprs": [
+    165,
+    196,
+    212
+   ],
+   "best_epr": 165,
+   "reproduces": false
+  },
+  {
+   "circuit": "qft",
+   "cx": 1966,
+   "per_seed_s": [
+    0.96,
+    1.01,
+    1.26
+   ],
+   "total_s": 3.23,
+   "best_seed_s": 0.96,
+   "eprs": [
+    180,
+    203,
+    243
+   ],
+   "best_epr": 180,
+   "reproduces": false
+  },
+  {
+   "circuit": "random",
+   "cx": 1627,
+   "per_seed_s": [
+    2.04,
+    2.05,
+    1.97
+   ],
+   "total_s": 6.06,
+   "best_seed_s": 1.97,
+   "eprs": [
+    753,
+    763,
+    732
+   ],
+   "best_epr": 732,
+   "reproduces": false
+  },
+  {
+   "circuit": "qaoa",
+   "cx": 3920,
+   "per_seed_s": [
+    1.73,
+    1.85,
+    1.71
+   ],
+   "total_s": 5.29,
+   "best_seed_s": 1.71,
+   "eprs": [
+    559,
+    603,
+    555
+   ],
+   "best_epr": 555,
+   "reproduces": false
+  },
+  {
+   "circuit": "qnn",
+   "cx": 8126,
+   "per_seed_s": [
+    3.26,
+    3.35,
+    3.45
+   ],
+   "total_s": 10.06,
+   "best_seed_s": 3.26,
+   "eprs": [
+    659,
+    539,
+    607
+   ],
+   "best_epr": 539,
+   "reproduces": false
+  },
+  {
+   "circuit": "multiplier",
+   "cx": 13040,
+   "per_seed_s": [
+    8.24,
+    7.04,
+    8.42
+   ],
+   "total_s": 23.7,
+   "best_seed_s": 7.04,
+   "eprs": [
+    1285,
+    1529,
+    1566
+   ],
+   "best_epr": 1285,
+   "reproduces": false
+  }
+ ]
+}

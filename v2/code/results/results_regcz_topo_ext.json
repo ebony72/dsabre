@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "date": "2026-08-10",
+    "config": "topo_ext",
+    "arch": "H-grid 2x3 of 4x4 (96 physical)",
+    "family": "regular-graph CZ ansatz, gen_regular_cz.py",
+    "layout": "SabreLayout per-core adaptive corner reservation, best of 3",
+    "pass_strategy": "fwd -> bwd (reversed DAG) -> fwd; best of pass1/pass3"
+  },
+  "results": [
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d2_s0_64",
+      "degree": 2,
+      "seed": 0,
+      "cx": 1984,
+      "eprs": 355,
+      "ls": 2024,
+      "time_s": 5.661,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d2_s1_64",
+      "degree": 2,
+      "seed": 1,
+      "cx": 1984,
+      "eprs": 243,
+      "ls": 1976,
+      "time_s": 4.554,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d2_s2_64",
+      "degree": 2,
+      "seed": 2,
+      "cx": 1984,
+      "eprs": 234,
+      "ls": 1642,
+      "time_s": 3.25,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d3_s0_64",
+      "degree": 3,
+      "seed": 0,
+      "cx": 2016,
+      "eprs": 1542,
+      "ls": 7292,
+      "time_s": 7.748,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d3_s1_64",
+      "degree": 3,
+      "seed": 1,
+      "cx": 2016,
+      "eprs": 1555,
+      "ls": 7173,
+      "time_s": 7.411,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d3_s2_64",
+      "degree": 3,
+      "seed": 2,
+      "cx": 2016,
+      "eprs": 1497,
+      "ls": 7227,
+      "time_s": 7.566,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d4_s0_64",
+      "degree": 4,
+      "seed": 0,
+      "cx": 2048,
+      "eprs": 1911,
+      "ls": 9074,
+      "time_s": 6.45,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d4_s1_64",
+      "degree": 4,
+      "seed": 1,
+      "cx": 2048,
+      "eprs": 2073,
+      "ls": 9835,
+      "time_s": 6.611,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d4_s2_64",
+      "degree": 4,
+      "seed": 2,
+      "cx": 2048,
+      "eprs": 2111,
+      "ls": 10082,
+      "time_s": 6.666,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d6_s0_64",
+      "degree": 6,
+      "seed": 0,
+      "cx": 1920,
+      "eprs": 2096,
+      "ls": 10052,
+      "time_s": 5.049,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d6_s1_64",
+      "degree": 6,
+      "seed": 1,
+      "cx": 1920,
+      "eprs": 2064,
+      "ls": 9933,
+      "time_s": 5.002,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d6_s2_64",
+      "degree": 6,
+      "seed": 2,
+      "cx": 1920,
+      "eprs": 1990,
+      "ls": 9560,
+      "time_s": 4.876,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d8_s0_64",
+      "degree": 8,
+      "seed": 0,
+      "cx": 2048,
+      "eprs": 2108,
+      "ls": 10187,
+      "time_s": 4.89,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d8_s1_64",
+      "degree": 8,
+      "seed": 1,
+      "cx": 2048,
+      "eprs": 2016,
+      "ls": 10166,
+      "time_s": 4.983,
+      "aborted": false
+    },
+    {
+      "config": "topo_ext",
+      "circuit": "regcz_d8_s2_64",
+      "degree": 8,
+      "seed": 2,
+      "cx": 2048,
+      "eprs": 2046,
+      "ls": 9918,
+      "time_s": 4.751,
+      "aborted": false
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "date": "2026-08-10",
+    "suite": "360q",
+    "layout": "SabreLayout corners-removed, best of 3 seeds",
+    "pass_strategy": "fwd -> bwd (reversed DAG) -> fwd; best of pass1/pass3",
+    "ts_seeds": 3,
+    "sl_seeds": 3,
+    "routers": {
+      "dS": "General_dSABRE_Router  (router.py)",
+      "dSE": "dSABRE_BurstExt        (dsabre_ext.py)"
+    }
+  },
+  "results": [
+    {
+      "suite": "360q",
+      "circuit": "qft",
+      "qubits": 360,
+      "cx": 13300,
+      "ts": null,
+      "routers": {
+        "dS": {
+          "eprs": 2326,
+          "ls": 19040,
+          "layout": "sl_seed2",
+          "time_s": 71.39,
+          "aborted": false,
+          "backup_activations": 67,
+          "force_make_room": 0,
+          "relief_candidates": 0,
+          "relief_picks": 0
+        },
+        "dSE": {
+          "eprs": 1890,
+          "ls": 15606,
+          "layout": "sl_seed1",
+          "time_s": 16.67,
+          "aborted": false,
+          "backup_activations": 35,
+          "force_make_room": 0,
+          "relief_candidates": 0,
+          "relief_picks": 0
+        }
+      }
+    },
+    {
+      "suite": "360q",
+      "circuit": "qpeexact",
+      "qubits": 360,
+      "cx": 13979,
+      "ts": null,
+      "routers": {
+        "dS": {
+          "eprs": 2394,
+          "ls": 18208,
+          "layout": "sl_seed1",
+          "time_s": 91.04,
+          "aborted": false,
+          "backup_activations": 39,
+          "force_make_room": 0,
+          "relief_candidates": 0,
+          "relief_picks": 0
+        },
+        "dSE": {
+          "eprs": 1938,
+          "ls": 16090,
+          "layout": "sl_seed2",
+          "time_s": 27.61,
+          "aborted": false,
+          "backup_activations": 31,
+          "force_make_room": 0,
+          "relief_candidates": 0,
+          "relief_picks": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+== 25q
+18 runs compared, 0 differ
+total wall  A=2.76s  B=0.90s  speedup 3.06x  (gmean per-run 3.10x)
+final_search_25q         gmean best    14.9 ( -2.6%)  gmean mean    15.0 ( -3.5%)  time    1.76s (1.95x)  worse>2%: 0/6
+== 36q
+18 runs compared, 0 differ
+total wall  A=1.62s  B=0.59s  speedup 2.74x  (gmean per-run 2.72x)
+final_search_36q         gmean best    11.7 (+11.5%)  gmean mean    12.6 ( +7.3%)  time    1.08s (1.82x)  worse>2%: 2/6
+== 64q
+27 runs compared, 0 differ
+total wall  A=35.39s  B=10.19s  speedup 3.47x  (gmean per-run 3.73x)
+final_search_64q         gmean best   159.6 ( -7.9%)  gmean mean   171.9 (-10.8%)  time   19.88s (1.95x)  worse>2%: 1/9
+== hhring
+27 runs compared, 0 differ
+total wall  A=35.67s  B=10.92s  speedup 3.27x  (gmean per-run 3.51x)
+final_search_hhring      gmean best    79.4 ( -6.8%)  gmean mean    82.1 (-10.1%)  time   14.84s (1.36x)  worse>2%: 1/9
+== hhstar
+27 runs compared, 0 differ
+total wall  A=38.12s  B=11.57s  speedup 3.30x  (gmean per-run 3.48x)
+final_search_hhstar      gmean best    84.3 (-16.6%)  gmean mean    93.6 (-15.4%)  time   15.78s (1.36x)  worse>2%: 1/9
+== 100q
+6 runs compared, 0 differ
+total wall  A=7.09s  B=2.20s  speedup 3.23x  (gmean per-run 3.23x)
+final_search_100q        gmean best   193.2 (-13.1%)  gmean mean   224.3 (-20.1%)  time    3.05s (1.39x)  worse>2%: 0/2
+== 200q
+6 runs compared, 0 differ
+total wall  A=25.64s  B=7.36s  speedup 3.48x  (gmean per-run 3.51x)
+final_search_200q        gmean best   715.5 (-13.6%)  gmean mean   795.2 (-10.5%)  time   20.07s (2.73x)  worse>2%: 0/2
+== 360q
+6 runs compared, 0 differ
+total wall  A=136.02s  B=31.11s  speedup 4.37x  (gmean per-run 4.26x)
+final_search_360q        gmean best  1671.9 (-12.6%)  gmean mean  2044.7 (-12.0%)  time   80.50s (2.59x)  worse>2%: 0/2
+ALL DONE
+RETIME DONE

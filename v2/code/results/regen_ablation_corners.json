@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "date": "2026-08-04",
+    "protocol": "SabreLayout corners-removed, best of 3 seeds, 3 forward passes"
+  },
+  "mechanism_ablation": {
+    "25q": [
+      {
+        "label": "full",
+        "suite": "25q",
+        "gmean_eprs": 15.32811800506643,
+        "gmean_ls": 136.99686045431798,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 23,
+            "ls": 284,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 1,
+            "ls": 6,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 2,
+            "ls": 15,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 33,
+            "ls": 334,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 48,
+            "ls": 624,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 178,
+            "ls": 1241,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "label": "no_lookahead",
+        "suite": "25q",
+        "gmean_eprs": 17.06173313775607,
+        "gmean_ls": 217.4515426083097,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 27,
+            "ls": 412,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 1,
+            "ls": 21,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 2,
+            "ls": 16,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 35,
+            "ls": 477,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 52,
+            "ls": 1014,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 251,
+            "ls": 1579,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "label": "no_cap_penalty",
+        "suite": "25q",
+        "gmean_eprs": 27.64051339390554,
+        "gmean_ls": 182.60803642215936,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 63,
+            "ls": 425,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 1,
+            "ls": 6,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 2,
+            "ls": 18,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 67,
+            "ls": 455,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 186,
+            "ls": 1141,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 284,
+            "ls": 1556,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "label": "no_hop_gain",
+        "suite": "25q",
+        "gmean_eprs": 15.32811800506643,
+        "gmean_ls": 136.99686045431798,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 23,
+            "ls": 284,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 1,
+            "ls": 6,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 2,
+            "ls": 15,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 33,
+            "ls": 334,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 48,
+            "ls": 624,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 178,
+            "ls": 1241,
+            "aborted": false
+          }
+        ]
+      }
+    ],
+    "64q": [
+      {
+        "label": "full",
+        "suite": "64q",
+        "gmean_eprs": 107.08602613657322,
+        "gmean_ls": 739.003746921752,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 202,
+            "ls": 1506,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 39,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 16,
+            "ls": 89,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 218,
+            "ls": 1622,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 501,
+            "ls": 5285,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "label": "no_lookahead",
+        "suite": "64q",
+        "gmean_eprs": 122.29017974671079,
+        "gmean_ls": 1165.799264177014,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 248,
+            "ls": 2240,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 4,
+            "ls": 78,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 24,
+            "ls": 144,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 285,
+            "ls": 2599,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 514,
+            "ls": 8473,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 959,
+            "ls": 4531,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "label": "no_cap_penalty",
+        "suite": "64q",
+        "gmean_eprs": 11.489125293076057,
+        "gmean_ls": 71.4142842854285,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "aborted": true
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 50,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 22,
+            "ls": 102,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "aborted": true
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "aborted": true
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "aborted": true
+          }
+        ]
+      },
+      {
+        "label": "no_hop_gain",
+        "suite": "64q",
+        "gmean_eprs": 106.25122425922056,
+        "gmean_ls": 735.235191104796,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 202,
+            "ls": 1506,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 39,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 16,
+            "ls": 89,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 208,
+            "ls": 1573,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 501,
+            "ls": 5285,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      }
+    ]
+  },
+  "passes_sweep": {
+    "25q": [
+      {
+        "passes": 1,
+        "suite": "25q",
+        "gmean_eprs": 20.504483349483284,
+        "gmean_ls": 152.72995700785415,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 24,
+            "ls": 261,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 2,
+            "ls": 11,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 4,
+            "ls": 18,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 36,
+            "ls": 312,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 56,
+            "ls": 656,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 192,
+            "ls": 1200,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 2,
+        "suite": "25q",
+        "gmean_eprs": 18.812153680452457,
+        "gmean_ls": 155.01218426864065,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 24,
+            "ls": 261,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 2,
+            "ls": 11,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 3,
+            "ls": 21,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 36,
+            "ls": 312,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 50,
+            "ls": 632,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 171,
+            "ls": 1167,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 3,
+        "suite": "25q",
+        "gmean_eprs": 18.7489174629605,
+        "gmean_ls": 161.1146982547547,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 24,
+            "ls": 309,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 2,
+            "ls": 11,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 3,
+            "ls": 21,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 36,
+            "ls": 312,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 49,
+            "ls": 673,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 171,
+            "ls": 1167,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 4,
+        "suite": "25q",
+        "gmean_eprs": 18.7489174629605,
+        "gmean_ls": 161.1146982547547,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 558,
+            "eprs": 24,
+            "ls": 309,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 24,
+            "eprs": 2,
+            "ls": 11,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 25,
+            "eprs": 3,
+            "ls": 21,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 580,
+            "eprs": 36,
+            "ls": 312,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 1223,
+            "eprs": 49,
+            "ls": 673,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1124,
+            "eprs": 171,
+            "ls": 1167,
+            "aborted": false
+          }
+        ]
+      }
+    ],
+    "64q": [
+      {
+        "passes": 1,
+        "suite": "64q",
+        "gmean_eprs": 128.9722843649771,
+        "gmean_ls": 804.4146952361633,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 243,
+            "ls": 1609,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 8,
+            "ls": 48,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 24,
+            "ls": 107,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 229,
+            "ls": 1655,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 605,
+            "ls": 5450,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 2,
+        "suite": "64q",
+        "gmean_eprs": 115.52918248408847,
+        "gmean_ls": 810.6546586041046,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 194,
+            "ls": 1535,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 56,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 24,
+            "ls": 107,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 229,
+            "ls": 1655,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 522,
+            "ls": 5129,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 3,
+        "suite": "64q",
+        "gmean_eprs": 112.60723561384859,
+        "gmean_ls": 808.5477992251541,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 167,
+            "ls": 1468,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 56,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 24,
+            "ls": 107,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 229,
+            "ls": 1655,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 520,
+            "ls": 5280,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      },
+      {
+        "passes": 4,
+        "suite": "64q",
+        "gmean_eprs": 112.42604802477777,
+        "gmean_ls": 806.4671499269322,
+        "circuits": [
+          {
+            "circuit": "ae",
+            "cx": 1962,
+            "eprs": 167,
+            "ls": 1468,
+            "aborted": false
+          },
+          {
+            "circuit": "ghz",
+            "cx": 63,
+            "eprs": 6,
+            "ls": 56,
+            "aborted": false
+          },
+          {
+            "circuit": "graphstate",
+            "cx": 64,
+            "eprs": 24,
+            "ls": 107,
+            "aborted": false
+          },
+          {
+            "circuit": "qft",
+            "cx": 1966,
+            "eprs": 229,
+            "ls": 1655,
+            "aborted": false
+          },
+          {
+            "circuit": "qnn",
+            "cx": 8126,
+            "eprs": 515,
+            "ls": 5199,
+            "aborted": false
+          },
+          {
+            "circuit": "random",
+            "cx": 1627,
+            "eprs": 712,
+            "ls": 3635,
+            "aborted": false
+          }
+        ]
+      }
+    ]
+  }
+}

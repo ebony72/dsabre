@@ -1,0 +1,22 @@
+25q  ae          BFS          front-layer checks=11151   rollbacks=0
+25q  ae          topological  front-layer checks=11126   rollbacks=0
+25q  ghz         BFS          front-layer checks=252     rollbacks=0
+25q  ghz         topological  front-layer checks=252     rollbacks=0
+25q  graphstate  BFS          front-layer checks=512     rollbacks=0
+25q  graphstate  topological  front-layer checks=512     rollbacks=0
+25q  qft         BFS          front-layer checks=10037   rollbacks=0
+25q  qft         topological  front-layer checks=10097   rollbacks=0
+25q  qnn         BFS          front-layer checks=17938   rollbacks=0
+25q  qnn         topological  front-layer checks=17984   rollbacks=0
+25q  random      BFS          front-layer checks=27746   rollbacks=0
+25q  random      topological  front-layer checks=27823   rollbacks=0
+64q  ae          BFS          front-layer checks=38982   rollbacks=4
+64q  ae          topological  front-layer checks=38835   rollbacks=7
+64q  qft         BFS          front-layer checks=34965   rollbacks=4
+64q  qft         topological  front-layer checks=35053   rollbacks=10
+64q  qpeexact    BFS          front-layer checks=38944   rollbacks=5
+64q  qpeexact    topological  front-layer checks=38971   rollbacks=9
+64q  random      BFS          front-layer checks=39183   rollbacks=5
+64q  random      topological  front-layer checks=39427   rollbacks=7
+TOTAL front-layer checks=439790, deadlock rollbacks=51, differences=0
+check_dag rc=0
