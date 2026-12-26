@@ -12,6 +12,11 @@ dominant cost on near-term modular hardware.
 > as first submitted is preserved verbatim in `code/_legacy_*_submitted.py` so
 > those numbers remain reproducible.
 
+> **v2** (2026-12-14) is in [`v2/`](v2/README.md): a 2.7–4.4× faster router
+> with identical output, an optional search mode that saves a further
+> 6.8–16.6 % of EPR pairs from 64 qubits up, and the updated paper
+> ([PDF](v2/paper/dsabre_v2.pdf)).
+
 This repository hosts the reference implementation, the benchmark
 harnesses, the benchmark circuits, the per-circuit result JSONs, and the
 compiled paper and online appendices.

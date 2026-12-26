@@ -1,8 +1,9 @@
-# dSABRE v2 — working copy (2026-11-17, re-timed and re-verified 2026-12-14)
+# dSABRE v2 (re-timed and re-verified 2026-12-14)
 
-The paper is under review (TCAD-2026-0901), so nothing outside this folder was
-changed. `v2/code` and `v2/paper` started as copies of `../code` and
-`../paper` and carry two changes:
+This folder holds the v2 router, the drivers and logs behind the v2 numbers,
+and the paper (`paper/dsabre_v2.pdf`: main text and appendices in one PDF).
+Everything unchanged from the revision -- the other baselines, ablations and
+their result files -- is in `../code`. v2 carries two changes:
 
 1. **A faster router with identical output.** Same EPR count, SWAP count,
    iteration count and final layout on every pass of every published
@@ -47,7 +48,7 @@ python3 check_dag.py > runs/check_dag.log   # maintained DAG vs live Qiskit DAG
 `tables/v2_*.tex` and `runs/v2_summary.json` (every v2 number the paper quotes,
 including the TeleSABRE times, the compile-time fits, recovery counts and the
 search-mode SWAP change). The 2026-11-17 runs are kept in
-`runs/archive_2026-11-17/`.
+the author's working copy.
 
 `bench_v2.py` is the A/B driver: `--code-dir ../../code` routes with the
 frozen revision, the default with v2, `--router search` with search mode.
@@ -117,35 +118,12 @@ Things to know before quoting these:
 
 ## Paper
 
-`v2/paper/dsabre.tex` builds to 12 pages. Everything added or changed is
-wrapped in `\vtwo{...}` and typeset blue; set `\colorlet{vtwocolor}{black}`
-for a clean copy.
-
-- Abstract, contributions, conclusion: 360-qubit QFT compile time 48 s → 16 s.
-  The abstract stays at 206 words (the ~200-word target); the search-mode
-  claim sits in the contributions list instead.
-- Section III-E: a "Search mode" paragraph.
-- Section IV-C: Runtime rewritten with the new times — dSABRE and TeleSABRE
-  from one session (2026-12-14), pytket-dqc from the earlier run, as the text
-  says; a "Search mode" paragraph.
-- To stay at 12 pages, three passages moved to the appendices: the
-  interconnect discussion and one sentence on multi-objective scheduling
-  (Section VI), the telegate scoring/amortisation detail (Section VI), and
-  the fitted compile-time exponents (Section IV-C). One sentence of the
-  conclusion that restated the recovery counts was dropped.
-- Appendices: maintained-DAG validation, updated exponents and timing table,
-  and a new "Search mode" subsection with the replay rule, per-suite and
-  per-circuit tables, recovery and SWAP effects, sensitivity and the held-out
-  test (with the disclosure that an earlier variant was tested on it).
-- **For arXiv:** set `vtwocolor` to black, and ship the appendices in the same
-  PDF (there is no TCAD online supplement yet). The paper's code link points
-  at `ebony72/dsabre`; this folder is published there under `v2/`, with
-  the paper's LaTeX sources kept local like `../paper`'s (only the PDFs are
-  committed).
+`paper/dsabre_v2.pdf` is the compiled paper, 21 pages with the appendices. The
+LaTeX sources are not in this repository.
 
 ## Not done
 
 - pytket-dqc timings were not re-measured.
 - The search mode was not run through the ablation, cost-model or
   cross-model experiments; those all still describe the default router.
-- `REPRODUCE.md`, the response letter and the cover letter are untouched.
+- `../REPRODUCE.md` still describes the revision in `../code`.
